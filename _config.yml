@@ -1,8 +1,8 @@
 # ---- Site settings: edit these first ----
-title: Your Name
-tagline: PhD student in Mechanical Engineering. I 3D print electromechanical actuators.
-description: Portfolio of actuators and hardware by Your Name, MechE PhD student.
-author: Your Name
+title: Justin Chan
+tagline: Mechanical engineering PhD student interested in developing novel technologies and efficient manufacturing systems through innovations in additive manufacturing.
+description: Portfolio by Justin Chan, MechE PhD student.
+author: Justin Chan
 
 # Leave url/baseurl as-is for a username.github.io repo named <username>.github.io.
 # With a custom domain, set url: "https://yourname.com".
@@ -10,10 +10,10 @@ url: ""
 baseurl: ""
 
 # Contact / links (delete any you don't want)
-email: you@university.edu
-university: Your University
-lab: Your Lab Name
-lab_url: https://example.edu
+email: jchan304@gatech.edu
+university: Georgia Institute of Technology
+lab: Sensing Technologies Lab
+lab_url: https://sites.gatech.edu/chen-mazumdar/
 links:
   - { label: "CV", url: "/assets/files/cv.pdf" }
   - { label: "Google Scholar", url: "https://scholar.google.com/" }
