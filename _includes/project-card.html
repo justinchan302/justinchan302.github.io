@@ -1,0 +1,13 @@
+<a class="card" href="{{ include.project.url | relative_url }}">
+  <div class="card-img">
+    <img src="{{ include.project.cover | relative_url }}" alt="{{ include.project.title }}" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      {% if include.project.status %}<span class="tag tag-{{ include.project.status | slugify }}">{{ include.project.status }}</span>{% endif %}
+      {% if include.project.year %}<span class="year">{{ include.project.year }}</span>{% endif %}
+    </div>
+    <h3>{{ include.project.title }}</h3>
+    <p>{{ include.project.summary }}</p>
+  </div>
+</a>

@@ -1,0 +1,6 @@
+# Newest first. Add a line here whenever something happens.
+# Fields: date (any text), text, optional url + link_label
+- date: "Dec 2026"
+  text: "Launched this site and started my PhD in MechE."
+- date: "Sep 2026"
+  text: "Joined the Your Lab Name at Your University."

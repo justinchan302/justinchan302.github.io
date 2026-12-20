@@ -1,0 +1,33 @@
+# ---- Site settings: edit these first ----
+title: Your Name
+tagline: PhD student in Mechanical Engineering. I 3D print electromechanical actuators.
+description: Portfolio of actuators and hardware by Your Name, MechE PhD student.
+author: Your Name
+
+# Leave url/baseurl as-is for a username.github.io repo named <username>.github.io.
+# With a custom domain, set url: "https://yourname.com".
+url: ""
+baseurl: ""
+
+# Contact / links (delete any you don't want)
+email: you@university.edu
+university: Your University
+lab: Your Lab Name
+lab_url: https://example.edu
+links:
+  - { label: "CV", url: "/assets/files/cv.pdf" }
+  - { label: "Google Scholar", url: "https://scholar.google.com/" }
+  - { label: "GitHub", url: "https://github.com/yourusername" }
+  - { label: "LinkedIn", url: "https://www.linkedin.com/in/yourusername/" }
+
+# ---- Build settings (no need to change) ----
+markdown: kramdown
+permalink: pretty
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+defaults:
+  - scope: { path: "", type: "projects" }
+    values: { layout: "project" }
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, .gitignore]

@@ -1,0 +1,13 @@
+---
+layout: default
+title: Projects
+permalink: /projects/
+---
+<h1>Projects</h1>
+<p class="lede">Actuators and hardware I've designed, printed, and tested.</p>
+<div class="grid">
+  {% assign all = site.projects | sort: "order" %}
+  {% for p in all %}
+    {% include project-card.html project=p %}
+  {% endfor %}
+</div>
